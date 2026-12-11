@@ -1,0 +1,17 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.vscode/
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.JPG
+*.JPEG
+*.PNG
+*.TIF
+*.TIFF
