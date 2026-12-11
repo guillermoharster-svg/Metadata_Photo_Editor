@@ -1,4 +1,4 @@
-# MetaPhoto Editor
+# Meta Data Photo Editor
 
 Aplicación de escritorio en Python para consultar y editar metadatos de imágenes JPG, JPEG, TIFF y PNG mediante una interfaz gráfica con Tkinter.
 
